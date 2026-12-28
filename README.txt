@@ -1,0 +1,1 @@
+Upload index.html to the ROOT of your GitHub repository (main branch). Enable GitHub Pages: Settings > Pages > Deploy from a branch > main > /(root).
